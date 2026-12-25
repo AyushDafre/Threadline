@@ -1,0 +1,6 @@
+{
+  "name": "Threadline",
+  "description": "A streaming multi-turn AI chat workspace with isolated session memory, starter prompts, configurable system instructions, and the companion Chainlit Python source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
